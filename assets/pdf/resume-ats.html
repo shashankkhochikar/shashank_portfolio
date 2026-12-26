@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shashank Girish Khochikar — Resume</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.4in 0 0.4in 0;
+    }
+
+    @page :first {
+      margin-top: 0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background: #fff;
+      color: #222;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.28;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .header {
+      background: #1c3557;
+      color: #fff;
+      padding: 16px 42px 12px;
+    }
+
+    .header h1 {
+      font-size: 22pt;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      margin-bottom: 4px;
+    }
+
+    .header .tagline {
+      font-size: 11.5pt;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: #e8eef5;
+    }
+
+    .header .contact {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 10pt;
+      color: #dce6f2;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .contact-item svg {
+      width: 13px;
+      height: 13px;
+      flex-shrink: 0;
+      fill: currentColor;
+      opacity: 0.92;
+    }
+
+    .contact-item a {
+      color: inherit;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .contact-row--links {
+      gap: 6px 16px;
+    }
+
+    .contact-item--url {
+      align-items: flex-start;
+      max-width: 100%;
+    }
+
+    .skills-groups {
+      margin-bottom: 2px;
+    }
+
+    .skill-group {
+      margin: 0 0 5px;
+      line-height: 1.35;
+      color: #333;
+    }
+
+    .skill-group .skill-label {
+      font-weight: 700;
+      color: #1c3557;
+    }
+
+    .body {
+      padding: 12px 42px 0;
+      background: #fff;
+    }
+
+    .section-title {
+      font-size: 14pt;
+      font-weight: 700;
+      color: #1c3557;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      line-height: 1.2;
+      margin: 20px 0 8px;
+    }
+
+    .section-title:first-child {
+      margin-top: 0;
+    }
+
+    .section-title.page-break {
+      break-before: page;
+      page-break-before: always;
+      margin-top: 0;
+    }
+
+    .summary-text {
+      margin: 0 0 2px;
+      line-height: 1.35;
+      color: #333;
+    }
+
+    ul {
+      margin: 0 0 2px 18px;
+    }
+
+    li {
+      margin-bottom: 1px;
+      line-height: 1.24;
+    }
+
+    .job {
+      margin-bottom: 6px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .job-title {
+      font-weight: 700;
+      font-size: 10.5pt;
+      color: #111;
+    }
+
+    .job-row,
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 10pt;
+      color: #444;
+      margin: 3px 0 5px;
+    }
+
+    .job-meta,
+    .edu-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .job-meta.loc,
+    .edu-meta.loc {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .job-meta svg,
+    .edu-meta svg {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      fill: #1c3557;
+    }
+
+    .project {
+      margin-bottom: 4px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .project-name {
+      font-weight: 700;
+    }
+
+    .project p {
+      font-size: 9.75pt;
+      color: #333;
+      margin-top: 2px;
+      line-height: 1.28;
+    }
+
+    .project-links {
+      font-size: 9.5pt;
+      color: #1c3557;
+      margin-top: 2px;
+      line-height: 1.35;
+    }
+
+    .project-links a {
+      color: #1c3557;
+      text-decoration: underline;
+    }
+
+    .edu-item {
+      margin-bottom: 6px;
+    }
+
+    .edu-title {
+      font-weight: 700;
+    }
+
+    .edu-row {
+      margin-top: 3px;
+      margin-bottom: 0;
+    }
+
+    .lang-line {
+      color: #333;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>Shashank Girish Khochikar</h1>
+    <p class="tagline">AI Engineer &amp; Mobile Application Developer</p>
+    <div class="contact">
+      <div class="contact-row">
+        <span class="contact-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.24 1l-2.2 2.22z"/></svg>
+          <a href="tel:+919503008804">+91 95030 08804</a>
+        </span>
+        <span class="contact-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <a href="mailto:shashank.khochikar@gmail.com">shashank.khochikar@gmail.com</a>
+        </span>
+        <span class="contact-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          Kolhapur, India
+        </span>
+      </div>
+      <div class="contact-row contact-row--links">
+        <span class="contact-item contact-item--url">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+          <a href="https://shashankportfolio-nu.vercel.app/" target="_blank" rel="noopener noreferrer">https://shashankportfolio-nu.vercel.app/</a>
+        </span>
+      </div>
+      <div class="contact-row contact-row--links">
+        <span class="contact-item contact-item--url">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14zm-11 14v-5H6v5h2zm-1-6a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm7 6h2v-2.2c0-1.66-2-1.5-2-1.5 0-1.03.94-1.25 1.5-1.25 1.06 0 1.5.72 1.5.72V11h2v-1c0-1.64-1.22-2-2.25-2S13 9.07 13 10.5c0 2.06 2 2.25 2 2.5V17z"/></svg>
+          <a href="https://www.linkedin.com/in/shashank-k-a9883912b/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/shashank-k-a9883912b/</a>
+        </span>
+        <span class="contact-item contact-item--url">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1 1.8-.7 2.2-1.2.7-.5 1.3-.7 2-.6 1 .1 1.8.5 2.4 1.1-2.1 2.2-1.6 4.4-.8 5.4.6.6 1.3.9 2.1.9.4 0 .8 0 1.2-.1.2-.8.7-1.5 1.3-2-.1-2.1-.9-2.6-.9-2.6.7-.4 1.4-1.6 1.4-3.2 0-2.3-.9-4.2-3.5-4.2-1.8 0-2.7 1.2-3.1 1.2s-1.6-1.1-2.7-1.1c-1.8 0-3.7 1.1-3.7 4 0 1.5.6 2.8 1.4 3.2 0 0-.8.5-.9 2.6.5-.4 1-.6 1.6-.6z"/></svg>
+          <a href="https://github.com/shashankkhochikar" target="_blank" rel="noopener noreferrer">https://github.com/shashankkhochikar</a>
+        </span>
+        <span class="contact-item contact-item--url">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6h-3V4.5A2.5 2.5 0 0012.5 2h-1A2.5 2.5 0 009 4.5V6H6a2 2 0 00-2 2v11a2 2 0 002 2h12a2 2 0 002-2V8a2 2 0 00-2-2zm-6-1.5c.3 0 .5.2.5.5V6h-1V5c0-.3.2-.5.5-.5zM8 9h8v2H8V9z"/></svg>
+          <a href="https://www.upwork.com/freelancers/~01f9016ef9e583edcf" target="_blank" rel="noopener noreferrer">https://www.upwork.com/freelancers/~01f9016ef9e583edcf</a>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="body">
+    <h2 class="section-title">Summary</h2>
+    <p class="summary-text">
+      Mobile developer with 11+ years shipping Android and Flutter apps for healthcare, real estate, collaboration, and on-demand products.
+      I lead delivery from architecture and APIs through store release, and I work directly with clients on scope and milestones.
+      I use AI coding tools in daily development and I am building AI engineering skills.
+    </p>
+
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-groups">
+      <p class="skill-group"><span class="skill-label">Mobile:</span> Flutter, Dart, Kotlin, Java, iOS, Riverpod, GoRouter, Dio, REST APIs, Firebase &amp; FCM, Server-Driven UI, WebRTC, Google Maps, Clean Architecture, MVVM</p>
+      <p class="skill-group"><span class="skill-label">Delivery:</span> Play Store, App Store, Flavors, CI/CD, Git</p>
+      <p class="skill-group"><span class="skill-label">Also:</span> React, Laravel, SQLite, MySQL</p>
+      <p class="skill-group"><span class="skill-label">Tools:</span> Android Studio, Xcode, Cursor</p>
+    </div>
+
+    <h2 class="section-title">Professional Experience</h2>
+
+    <article class="job">
+      <p class="job-title">Mobile App Development Team Lead &amp; Project Manager | OnPoint Software Services Pvt. Ltd.</p>
+      <div class="job-row">
+        <span class="job-meta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+          Oct 2020 – Apr 2026
+        </span>
+        <span class="job-meta loc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          Kolhapur, India
+        </span>
+      </div>
+      <ul>
+        <li>Led the mobile app development team and owned Flutter architecture and API work on live client apps.</li>
+        <li>Managed project scope, estimates, milestones, and delivery from kickoff through store release.</li>
+        <li>Spoke with clients on requirements, progress, and changes, then turned those talks into a clear build plan.</li>
+        <li>Shipped healthcare, real-estate, and collaboration apps with Firebase, REST APIs, flavor builds, and Play Store / App Store releases.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <p class="job-title">Mobile Application Developer | Vishwanet Computers Pvt. Ltd.</p>
+      <div class="job-row">
+        <span class="job-meta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+          Dec 2019 – Sep 2020
+        </span>
+        <span class="job-meta loc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          Kolhapur, India
+        </span>
+      </div>
+      <ul>
+        <li>Built and released cross-platform mobile apps for client projects.</li>
+        <li>Connected the apps to REST APIs for live data.</li>
+        <li>Worked with designers and backend developers so the build matched the client brief.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <p class="job-title">Mobile Developer (Android / iOS) | VizippIndia (Edbrix)</p>
+      <div class="job-row">
+        <span class="job-meta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+          Sep 2017 – Sep 2019
+        </span>
+        <span class="job-meta loc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          Kolhapur, India
+        </span>
+      </div>
+      <ul>
+        <li>Built Android and iOS apps for education and enterprise clients.</li>
+        <li>Added video calling features used in those products.</li>
+        <li>Fixed crashes and improved app speed and stability before release.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <p class="job-title">Android Developer | ClickIt Pvt. Ltd. and Vishwanet Computers</p>
+      <div class="job-row">
+        <span class="job-meta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+          Nov 2015 – Aug 2017
+        </span>
+        <span class="job-meta loc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          Kolhapur, India
+        </span>
+      </div>
+      <ul>
+        <li>Wrote native Android apps in Java for client business use.</li>
+        <li>Handled Play Store releases, bug fixes, and later feature updates.</li>
+        <li>Maintained live apps after launch, not only the first version.</li>
+      </ul>
+    </article>
+
+    <h2 class="section-title page-break">Selected Projects</h2>
+
+    <article class="project">
+      <p class="project-name">Healthy BMI Forever — Flutter</p>
+      <p>Health and fitness app where users check BMI, follow diet plans, watch exercise and mindset videos, and review activity history. Built the Flutter app, connected the product flows, and prepared the Play Store release.</p>
+      <p class="project-links">Play Store : <a href="https://play.google.com/store/apps/details?id=com.healthybmi.mobapp" target="_blank" rel="noopener noreferrer">play.google.com</a> · Website : <a href="https://healthybmiforever.com" target="_blank" rel="noopener noreferrer">healthybmiforever.com</a></p>
+    </article>
+
+    <article class="project">
+      <p class="project-name">EZDigital — Flutter</p>
+      <p>Healthcare app for digital health records. Users can keep records in one place and pull wearable data through Terra API SDK and Google Fit. Built the Flutter screens and the health-data integration.</p>
+      <p class="project-links">Play Store : <a href="https://play.google.com/store/apps/details?id=com.ezdigital.app" target="_blank" rel="noopener noreferrer">play.google.com</a></p>
+    </article>
+
+    <article class="project">
+      <p class="project-name">Open Houses Direct — Android / Kotlin</p>
+      <p>Real-estate app for browsing open houses. Buyers can use maps, geolocation, and property areas, with listings loaded from the backend. Built the Android app, map features, and API integration.</p>
+      <p class="project-links">App Store : <a href="https://apps.apple.com/in/app/open-houses-direct/id1435149635" target="_blank" rel="noopener noreferrer">apps.apple.com</a> · Website : <a href="https://openhousesdirect.com" target="_blank" rel="noopener noreferrer">openhousesdirect.com</a></p>
+    </article>
+
+    <article class="project">
+      <p class="project-name">ILAJ — Android / Kotlin</p>
+      <p>On-demand home services app for booking maintenance and repair work. Customers request a service, and the app talks to the backend to manage the booking. Built the Android app and the backend connection.</p>
+      <p class="project-links">Play Store : <a href="https://play.google.com/store/apps/details?id=com.ilaj.android" target="_blank" rel="noopener noreferrer">play.google.com</a> · App Store : <a href="https://apps.apple.com/ae/app/ilaj/id1507669173" target="_blank" rel="noopener noreferrer">apps.apple.com</a> · Website : <a href="https://www.ilaj.ae" target="_blank" rel="noopener noreferrer">ilaj.ae</a></p>
+    </article>
+
+    <article class="project">
+      <p class="project-name">Saintfarm — Android / Kotlin</p>
+      <p>Organic grocery app for browsing products, placing orders, and following delivery. Built the Android app, API calls, and keeping the ordering flow reliable.</p>
+      <p class="project-links">App Store : <a href="https://apps.apple.com/us/app/saintfarm-organic-superstore/id1527062510" target="_blank" rel="noopener noreferrer">apps.apple.com</a> · Website : <a href="https://www.saintfarms.com" target="_blank" rel="noopener noreferrer">saintfarms.com</a></p>
+    </article>
+
+    <article class="project">
+      <p class="project-name">Voffis — Flutter</p>
+      <p>Team app for collaboration and live video calls. The calling side uses WebRTC and MediaSoup so people can talk and work together in the app. Built the Flutter client for Android and iOS.</p>
+      <p class="project-links">App Store : <a href="https://apps.apple.com/in/app/voffis/id6503163636" target="_blank" rel="noopener noreferrer">apps.apple.com</a> · Website : <a href="https://voffis.com" target="_blank" rel="noopener noreferrer">voffis.com</a></p>
+    </article>
+
+    <article class="project">
+      <p class="project-name">Essenza — Automobili Pininfarina — Android</p>
+      <p>Luxury automotive Android app for the Pininfarina brand experience. The app loads content from backend services and needed careful performance work so screens stayed smooth. Built the Android app, backend connection, and performance fixes.</p>
+      <p class="project-links">Website : <a href="https://www.automobili-pininfarina.com/battista" target="_blank" rel="noopener noreferrer">automobili-pininfarina.com</a></p>
+    </article>
+
+    <article class="project">
+      <p class="project-name">ProBizCa — Flutter</p>
+      <p>Business app for digital cards, leads, contacts, marketing, invoicing, and simple analytics. Built the Flutter app and connected it to the APIs behind those business tools.</p>
+      <p class="project-links">Play Store : <a href="https://play.google.com/store/apps/details?id=com.probizca.app" target="_blank" rel="noopener noreferrer">play.google.com</a> · App Store : <a href="https://apps.apple.com/in/app/probizca/id6737504498" target="_blank" rel="noopener noreferrer">apps.apple.com</a> · Website : <a href="https://probizca.com" target="_blank" rel="noopener noreferrer">probizca.com</a></p>
+    </article>
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="edu-item">
+      <p class="edu-title">Master of Computer Applications | K.I.T’s IMER, Shivaji University</p>
+      <div class="edu-row">
+        <span class="edu-meta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+          Apr 2017 · 74.9%
+        </span>
+        <span class="edu-meta loc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          Kolhapur, India
+        </span>
+      </div>
+    </div>
+
+    <div class="edu-item">
+      <p class="edu-title">Bachelor of Computer Applications | The New College, Shivaji University</p>
+      <div class="edu-row">
+        <span class="edu-meta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+          Apr 2014 · 64%
+        </span>
+        <span class="edu-meta loc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          Kolhapur, India
+        </span>
+      </div>
+    </div>
+
+    <h2 class="section-title">Leadership</h2>
+    <ul>
+      <li>Taught Android workshops for master’s students at KIT IMER, bachelor students at The New College, and working professionals at VAMNICOM (2015–2018).</li>
+    </ul>
+
+    <h2 class="section-title">Languages</h2>
+    <p class="lang-line">English (Intermediate) · Hindi · Marathi</p>
+  </main>
+</body>
+</html>
