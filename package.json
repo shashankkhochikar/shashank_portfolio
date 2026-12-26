@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vercel dev",
-    "build": "echo 'Static site - no build step required'",
+    "build": "node -e \"console.log('Static site - no build step required')\"",
     "lint": "echo 'No linting configured for static HTML site'"
   },
   "repository": {
